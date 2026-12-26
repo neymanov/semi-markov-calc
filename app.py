@@ -59,7 +59,7 @@ with tab1:
         p0_1 = (1.0 - ratio) / denom
         pa_1 = 1.0 - (1.0 - ratio * np.exp(gamma1 * a1)) / denom
         # Stasionar orta qiymət (ədədi inteqrallama)
-        ex_1 = np.trapz(1.0 - pi_vals, xs1) + a1 * pa_1
+        ex_1 = np.trapezoid(1.0 - pi_vals, xs1) + a1 * pa_1
         rejim = f"Asimmetrik (γ = {gamma1:.4f})"
 
     with col_out:
